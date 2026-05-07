@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comentários</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Container centralizado */
+        .comments-section {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        
+        /* Título */
+        .comments-section h2 {
+            text-align: center;
+            color: #D21617;
+            margin-bottom: 30px;
+        }
+        
+        /* Formulário simples */
+        #formComentario {
+            background: #111;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+        }
+        
+        #formComentario input, #formComentario textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            background: #000;
+            border: 1px solid #333;
+            color: #fff;
+            border-radius: 5px;
+        }
+        
+        /* Botão enviar */
+        button {
+            background: #D21617;
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        /* Lista de comentários */
+        #listaComentarios {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        /* Cada comentário */
+        .comentario {
+            background: #0a0a0a;
+            padding: 25px;
+            border-left: 5px solid #D21617;
+            border-radius: 5px;
+        }
+        
+        .comentario strong {
+            color: #D21617;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header igual aos outros -->
+    <header>
+        <img id="logo" src="https://a.storyblok.com/f/178900/1366x770/d9001d67c9/demon-slayer-infinity-castle-ii-jp-logo.png" alt="Logo">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../contato/contato.html">Contato</a></li>
+                <li><a href="../fotos/fotos.html">Fotos</a></li>
+                <li><a href="comentarios.html">Comentários</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="comments-section">
+        <h2>Deixe seu Comentário</h2>
+        
+        <!-- Formulário com IDs para o JS -->
+        <form id="formComentario">
+            <input type="text" id="nome" placeholder="Seu nome" required>
+            <textarea id="mensagem" placeholder="Sua mensagem..." rows="4" required></textarea>
+            <button type="submit">Enviar Comentário</button>
+        </form>
+        
+        <!-- Lista onde JS adiciona comentários -->
+        <div id="listaComentarios"></div>
+    </div>
+
+    <footer>
+        <span>Desenvolvido por Victor © 2026</span>
+    </footer>
+
+    <!-- Script no final -->
+    <script src="script.js"></script>
+</body>
+</html>

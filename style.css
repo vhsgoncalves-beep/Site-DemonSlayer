@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header fixo no topo */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.9);
+    position: sticky;
+    top: 0;
+}
+
+#logo {
+    width: 150px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D21617;
+    background: rgba(210,22,23,0.2);
+}
+
+/* Banner de fundo */
+#banner {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), 
+                url('https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/3994/6e945bba5861dc0d525b8e85317aa808.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Trailer container */
+#trailer-container {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.content {
+    max-width: 1200px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.trailer {
+    width: 60%;
+    max-width: 700px;
+    border-radius: 15px;
+    border: 2px solid #333;
+}
+
+#sinopse {
+    width: 40%;
+}
+
+.description {
+    font-family: 'Kdam Thmor Pro', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.button {
+    background: #D21617;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #ff4444;
+    transform: scale(1.05);
+}
+
+/* Cards dos personagens */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.card {
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    display: flex;
+    align-items: end;
+    padding: 25px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 24px;
+    border: 2px solid #333;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: #D21617;
+}
+
+/* Imagens dos cards */
+.banner-1 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('https://uploads.jovemnerd.com.br/wp-content/uploads/2024/06/demon_slayer_season_4__su1c7k.jpg'); }
+.banner-2 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('https://www.einerd.com/wp-content/uploads/2025/08/Captura-de-tela-2025-08-07-133519.jpg'); }
+.banner-3 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8)), url('https://m.media-amazon.com/images/S/pv-target-images/d4d4afa0c461362a1af7146a0fd25025a6409a690c45d75926c69a7f532bdd5c.jpg'); }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #333;
+}
+
+#logo-footer {
+    width: 120px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .trailer, #sinopse {
+        width: 100%;
+    }
+    
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+}

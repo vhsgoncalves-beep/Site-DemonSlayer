@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Container centralizado */
+        .contato {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        
+        /* Título */
+        .contato h1 {
+            text-align: center;
+            color: #D21617;
+            margin-bottom: 30px;
+        }
+        
+        /* Formulário */
+        form {
+            background: #111;
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid #333;
+        }
+        
+        /* Labels */
+        label {
+            display: block;
+            color: #D21617;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        
+        /* Inputs e textarea */
+        input, textarea {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #000;
+            border: 1px solid #333;
+            color: #fff;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        /* Foco nos inputs */
+        input:focus, textarea:focus {
+            border-color: #D21617;
+            outline: none;
+        }
+        
+        /* Botão */
+        button {
+            width: 100%;
+            background: #D21617;
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #ff4444;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header igual -->
+    <header>
+        <img id="logo" src="https://a.storyblok.com/f/178900/1366x770/d9001d67c9/demon-slayer-infinity-castle-ii-jp-logo.png" alt="Logo">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="../fotos/fotos.html">Fotos</a></li>
+                <li><a href="../comentarios/comentarios.html">Comentários</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contato">
+        <h1>Entre em Contato</h1>
+        
+        <!-- Formulário simples -->
+        <form>
+            <label>Nome:</label>
+            <input type="text" placeholder="Seu nome" required>
+            
+            <label>Email:</label>
+            <input type="email" placeholder="seu@email.com" required>
+            
+            <label>Mensagem:</label>
+            <textarea rows="5" placeholder="Digite sua mensagem..."></textarea>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <footer>
+        <span>Desenvolvido por Victor © 2026</span>
+    </footer>
+</body>
+</html>
